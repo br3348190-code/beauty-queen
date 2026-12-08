@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Queen | Online Beauty Store</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fff8fb;color:#422b38}
+header{background:white;padding:17px;text-align:center;border-bottom:2px solid #ffe0ed}
+.logo{font-size:30px;font-weight:bold;color:#e83e83}
+header p{margin:5px;color:#997080}
+nav{display:flex;justify-content:center;gap:20px;padding:13px;background:#ffe6f0;flex-wrap:wrap}
+nav a{color:#8d3159;text-decoration:none;font-weight:bold}
+.hero{padding:45px 20px;text-align:center;background:linear-gradient(120deg,#ffe0ed,#fff)}
+.hero h1{font-size:35px;color:#d83278}
+.hero p{font-size:16px}
+.btn{background:#e83e83;color:white;border:0;padding:12px 22px;border-radius:25px;font-weight:bold;cursor:pointer}
+section{padding:25px 16px}
+h2{text-align:center;color:#d83278}
+.categories{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.category{background:white;border:1px solid #ffd1e2;border-radius:14px;padding:18px 8px;text-align:center;font-weight:bold;color:#a63d69}
+.category span{display:block;font-size:28px;margin-bottom:8px}
+.empty{text-align:center;background:white;padding:30px;border-radius:15px;border:1px dashed #efa7c5}
+footer{background:#f9dce9;text-align:center;padding:25px;margin-top:25px}
+footer p{margin:7px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">👑 Beauty Queen</div>
+<p>Your Beauty, Our Passion</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+<h1>Welcome to Beauty Queen</h1>
+<p>Discover Your Beauty, Shine Every Day!</p>
+<p>মেয়েদের সৌন্দর্য ও ফ্যাশনের বিশ্বস্ত ঠিকানা</p>
+<button class="btn" onclick="document.getElementById('categories').scrollIntoView()">Shop Now</button>
+</div>
+
+<section id="categories">
+<h2>Our Categories 💗</h2>
+<div class="categories">
+<div class="category"><span>💄</span>লিপস্টিক ও মেকআপ</div>
+<div class="category"><span>🧴</span>ফেসওয়াশ ও স্কিন কেয়ার</div>
+<div class="category"><span>💅</span>নেইলপলিশ</div>
+<div class="category"><span>🌸</span>পারফিউম</div>
+<div class="category"><span>💎</span>কানের দুল ও গয়না</div>
+<div class="category"><span>💍</span>চুড়ি ও ফ্যাশন অ্যাক্সেসরিজ</div>
+<div class="category"><span>🎀</span>হেয়ার কেয়ার</div>
+<div class="category"><span>🎁</span>বিউটি গিফট সেট</div>
+</div>
+</section>
+
+<section id="products">
+<h2>Our Products 🛍️</h2>
+<div class="empty">
+<h3>Coming Soon! 💕</h3>
+<p>আমাদের নতুন নতুন পণ্য খুব শীঘ্রই এখানে পাওয়া যাবে।</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="empty">
+<p>👑 Beauty Queen Online Store</p>
+<p>Online Shopping | UPI Payment | Cash on Delivery</p>
+<p>WhatsApp: নম্বর পরে যোগ করা হবে</p>
+</div>
+</section>
+
+<footer>
+<strong>👑 Beauty Queen</strong>
+<p>Thank you for visiting our store!</p>
+<p>© 2026 Beauty Queen. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
